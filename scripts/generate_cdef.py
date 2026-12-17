@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
-HEADERS_ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "obs-studio-33.0.0" / "libobs"
+HEADERS_ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "obs-studio-33.0.3" / "libobs"
 #: obs.dll of the same release: its export table says which functions exist.
 #: Defaults to the Windows bundle fetch_libs.py writes; pass another path as the
 #: second argument to avoid fetching the whole Windows bundle.

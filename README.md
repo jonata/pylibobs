@@ -72,7 +72,7 @@ Maintainers / contributors can refresh the bundled libs by running:
 ```bash
 python scripts/fetch_libs.py                  # current platform
 python scripts/fetch_libs.py --all            # every platform
-python scripts/fetch_libs.py --version 33.0.0 # pin OBS version
+python scripts/fetch_libs.py --version 33.0.3 # pin OBS version
 ```
 
 This downloads libobs from the official OBS GitHub release. The `_libs/` tree is `.gitignore`d
@@ -310,7 +310,7 @@ backpressure and timing. It requires PyObjC only for the example's native window
 
 ### API declarations
 
-`pylibobs` targets **libobs 33.0.0** and declares every function it exports (1381
+`pylibobs` targets **libobs 33.0.3** and declares every function it exports (1381
 `obs_*` / `gs_*` / `signal_*` / `proc_*` / `calldata_*` / `audio_output_*` / `video_output_*`
 symbols), reachable via `pylibobs._ffi.get_lib()`. 1155 of them carry their full C
 signature; the remaining 226 are declared as `void f(void)` placeholders because
